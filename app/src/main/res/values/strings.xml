@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AplicacionGrabacionCamara</string>
+    <string name="btn_grabar">Grabar video</string>
+    <string name="btn_salvar">Salvar</string>
+</resources>
